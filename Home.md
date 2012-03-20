@@ -1,1 +1,1 @@
-Welcome to the CodeIgniter-Sublime-Snippets wiki!
+Welcome to the CodeIgniter Sublime Snippets wiki!
