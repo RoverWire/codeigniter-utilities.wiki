@@ -6,9 +6,10 @@ This wiki intends to be used as reference for the sublime/atom package. Feel fre
 Contents:
 - [General Snippets](https://github.com/RoverWire/codeigniter-utilities/wiki/General-Snippets)
 - Classes
-  - [Benchmark](https://github.com/RoverWire/codeigniter-utilities/wiki/Benchmark-Library)
-  - [Calendar](https://github.com/RoverWire/codeigniter-utilities/wiki/Calendar-Library)
-  - [Cart](https://github.com/RoverWire/codeigniter-utilities/wiki/Cart-Library)
-  - [Config](https://github.com/RoverWire/codeigniter-utilities/wiki/Config-Library)
+  - [Benchmark](https://github.com/RoverWire/codeigniter-utilities/wiki/classes/Benchmark-Library)
+  - [Calendar](https://github.com/RoverWire/codeigniter-utilities/wiki/classes/Calendar-Library)
+  - [Cart](https://github.com/RoverWire/codeigniter-utilities/wiki/classes/Cart-Library)
+  - [Config](https://github.com/RoverWire/codeigniter-utilities/wiki/classes/Config-Library)
+  - [Email](https://github.com/RoverWire/codeigniter-utilities/wiki/classes/Email-Library)
 - Drivers
 - Helpers
