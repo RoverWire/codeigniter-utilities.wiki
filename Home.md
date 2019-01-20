@@ -9,5 +9,6 @@ Contents:
   - [Benchmark](https://github.com/RoverWire/codeigniter-utilities/wiki/Benchmark-Library)
   - [Calendar](https://github.com/RoverWire/codeigniter-utilities/wiki/Calendar-Library)
   - [Cart](https://github.com/RoverWire/codeigniter-utilities/wiki/Cart-Library)
+  - [Config](https://github.com/RoverWire/codeigniter-utilities/wiki/Config-Library)
 - Drivers
 - Helpers
