@@ -37,3 +37,10 @@ This is a snippets that creates a gitignore file with some default contents:
 `cihtaccess`
 
 For apache users, this helps to create a default .htaccess file to use friendly urls.
+
+### Codeigniter PHP tag
+
+`ciphp`
+
+This adds the first line tag used on the php files to avoid execution.
+`<?php if ( ! defined('BASEPATH')) exit('No direct script access allowed');`
