@@ -1,4 +1,4 @@
-# General Snippets
+This snippets are for general purppose and not related to any class or package inside codeigniter.
 
 ### Create a Controller
 
