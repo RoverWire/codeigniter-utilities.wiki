@@ -1,0 +1,39 @@
+# General Snippets
+
+### Create a Controller
+
+`cicontroller`
+
+It creates a base code for a controller. If the file was previously saved, it will take the file name for the path in the final comment at the end of the controller.
+
+### Create a Model
+
+`cimodel`
+
+Creates a base code for a basic model.
+
+### Create a Helper
+
+`cihelper`
+
+Creates a base code for a custom helper. You can specify the name and the params on the base documentation generated.
+
+### Create a .gitignore file
+
+`cigitignore`
+
+This is a snippets that creates a gitignore file with some default contents:
+
+```
+*/config/development
+*/logs/log-*.php
+*/logs/!index.html
+*/cache/*
+*/cache/!index.html
+```
+
+### Create a .htaccess
+
+`cihtaccess`
+
+For apache users, this helps to create a default .htaccess file to use friendly urls.
