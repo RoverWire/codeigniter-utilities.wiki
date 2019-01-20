@@ -26,6 +26,12 @@ _Trigger:_ `cimailcc`
 
 Results: `$this->email->cc('')`
 
+### Clear atachments
+
+_Trigger:_ `cimailclear`
+
+Results: `$this->email->clear()`
+
 ### Set FROM to email 
 
 _Trigger:_ `cimailfrom`
