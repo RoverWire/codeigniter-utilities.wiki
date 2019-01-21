@@ -31,6 +31,13 @@ $config['debug']    = TRUE;
 $this->ftp->connect($config);
 ```
 
+### Change directory 
+
+_Triger:_ `ciftpcd`
+
+Results: `$this->ftp->changedir($path);`
+
+
 ### Delete directory
 
 _Trigger:_ `ciftpdeldir`
