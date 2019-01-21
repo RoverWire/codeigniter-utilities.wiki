@@ -12,5 +12,6 @@ Contents:
   - [Config](https://github.com/RoverWire/codeigniter-utilities/wiki/Config-Library)
   - [Email](https://github.com/RoverWire/codeigniter-utilities/wiki/Email-Library)
   - [Encrypt](https://github.com/RoverWire/codeigniter-utilities/wiki/Encrypt-Library)
+  - [File Upload](https://github.com/RoverWire/codeigniter-utilities/wiki/File-Uploading-Library)
 - Drivers
 - Helpers
