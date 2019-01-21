@@ -1,6 +1,6 @@
 # Documentation
 
-This wiki intends to be used as reference for the sublime/atom package. Feel free to contribute, the only requirement is preppend `ci_` in the trigger, this is to not alter any other sublime command or extension and scope all to codeigniter.
+This wiki intends to be used as reference for the sublime/atom package. Feel free to contribute, the only requirement is preppend `ci` in the trigger, this is to not alter any other sublime command or extension and scope all to codeigniter.
 
 
 Contents:
@@ -11,5 +11,6 @@ Contents:
   - [Cart](https://github.com/RoverWire/codeigniter-utilities/wiki/Cart-Library)
   - [Config](https://github.com/RoverWire/codeigniter-utilities/wiki/Config-Library)
   - [Email](https://github.com/RoverWire/codeigniter-utilities/wiki/Email-Library)
+  - [Encrypt](https://github.com/RoverWire/codeigniter-utilities/wiki/Encrypt-Library)
 - Drivers
 - Helpers

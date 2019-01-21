@@ -26,7 +26,7 @@ _Trigger:_ `cimailcc`
 
 Results: `$this->email->cc('')`
 
-### Clear atachments
+### Clear attachments
 
 _Trigger:_ `cimailclear`
 
