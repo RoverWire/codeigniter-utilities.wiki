@@ -12,5 +12,6 @@ Contents:
   - [Encrypt](https://github.com/RoverWire/codeigniter-utilities/wiki/Encrypt-Library)
   - [File Upload](https://github.com/RoverWire/codeigniter-utilities/wiki/File-Uploading-Library)
   - [Form Validation](https://github.com/RoverWire/codeigniter-utilities/wiki/Form-Validation-Library)
+  - [FTP](https://github.com/RoverWire/codeigniter-utilities/wiki/FTP-Library)
 - Drivers
 - Helpers
