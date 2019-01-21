@@ -13,5 +13,6 @@ Contents:
   - [File Upload](https://github.com/RoverWire/codeigniter-utilities/wiki/File-Uploading-Library)
   - [Form Validation](https://github.com/RoverWire/codeigniter-utilities/wiki/Form-Validation-Library)
   - [FTP](https://github.com/RoverWire/codeigniter-utilities/wiki/FTP-Library)
+  - [Input](https://github.com/RoverWire/codeigniter-utilities/wiki/Input-Library)
 - Drivers
 - Helpers
