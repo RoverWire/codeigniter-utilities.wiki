@@ -37,7 +37,6 @@ _Triger:_ `ciftpcd`
 
 Results: `$this->ftp->changedir($path);`
 
-
 ### Delete directory
 
 _Trigger:_ `ciftpdeldir`
@@ -74,7 +73,7 @@ _Trigger:_ `ciftpmkdir`
 
 Results: `$this->ftp->mkdir($local, 0775);`
 
-#### Move file
+### Move file
 
 _Trigger:_ `ciftpmv`
 
