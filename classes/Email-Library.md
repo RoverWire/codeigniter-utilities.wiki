@@ -32,7 +32,7 @@ _Trigger:_ `cimailclear`
 
 Results: `$this->email->clear()`
 
-### Set FROM to email 
+### Set from to email 
 
 _Trigger:_ `cimailfrom`
 
