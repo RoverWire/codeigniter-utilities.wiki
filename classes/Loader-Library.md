@@ -1,4 +1,4 @@
-Official Codeginiter documentation [ftp library reference](https://codeigniter.com/user_guide/libraries/loader.html)
+Official Codeginiter documentation [loader library reference](https://codeigniter.com/user_guide/libraries/loader.html)
 
 ### Add package
 
