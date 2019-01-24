@@ -1,4 +1,4 @@
-Official documentation for [input library](https://codeigniter.com/user_guide/libraries/input.html)
+Official Codeigniter documentation for [input library](https://codeigniter.com/user_guide/libraries/input.html)
 
 ### Get variable value
 
